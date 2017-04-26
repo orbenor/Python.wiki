@@ -6,3 +6,5 @@ Welcome to the Python wiki!
 כאן נתחיל את התוכנית הראשונה בפייתון
 
 
+print "Hello World"
+
